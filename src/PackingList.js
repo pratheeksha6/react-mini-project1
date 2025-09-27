@@ -5,7 +5,7 @@ export default function PackingList({
   items,
   onDeleteItem,
   onToggleItem,
-  onClearItem,
+  onClearList,
 }) {
   const [sortBy, setSortBy] = useState("input");
   let sortedItems;
@@ -37,7 +37,7 @@ export default function PackingList({
           <option value="description">Sort by description</option>
           <option value="packed">Sort by packed status</option>
         </select>
-        <button onClick={onClearItem}>Clear List</button>
+        <button onClick={onClearList}>Clear List</button>
       </div>
     </div>
   );
